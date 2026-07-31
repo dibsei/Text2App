@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+backend/.env
+backend/projects.db
+
+# Node
+node_modules/
+dist/
+
+# Generated apps (runtime output, not source)
+generated-apps/*
+!generated-apps/.gitkeep
+
+# OS
+.DS_Store
